@@ -30,6 +30,7 @@
 | 项目 | 说明 |
 |------|------|
 | [gonwe.github.io](https://github.com/gonwe/gonwe.github.io) | 📝 个人技术博客 — 94 篇文章，markdown 驱动 |
+| [corp-web](https://github.com/gonwe/corp-web) | 🏢 Svelte 静态企业官网模板 — [在线 Demo](https://corp-web-o2u.pages.dev) |
 | [general-admin](https://github.com/gonwe/general-admin) | 🖥️ OA 后台管理系统 — Vue3 + Element Plus + Vite |
 | [general-admin-server](https://github.com/gonwe/general-admin-server) | ⚙️ OA 系统服务端 — Node.js + Koa2 + MongoDB |
 | [svelte-g2plot-pie](https://github.com/gonwe/svelte-g2plot-pie) | 🥧 Svelte 饼图组件，基于 AntV/G2Plot |
