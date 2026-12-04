@@ -1,3 +1,3 @@
-互联网从业者，喜欢捣鼓各种有趣的东西，偶尔写点代码。
+I work in the internet industry, enjoy tinkering with technology, and write a little code from time to time.
 
-[个人博客](https://gonwe.cn)
+[Personal blog](https://gonwe.cn)
